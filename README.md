@@ -49,7 +49,16 @@ Full example: [`examples/basic`](examples/basic).
 | `extra_tags` | More tags to add to everything this kit creates. | `{}` |
 
 ## Outputs
-`tags`, `function_name`, `topic_arn`.
+
+| Name | Description |
+|---|---|
+| `tags` | The mandatory tags. Pass them to your provider's `default_tags` so everything you build carries them. |
+| `function_name` | The report function. Run it once by hand (Test in the Lambda console) to get this week's email now. |
+| `topic_arn` | The SNS topic the report goes to. Subscribe Slack or more addresses to it if you like. |
+
+## Tests
+
+`terraform test` runs plan-only checks with mocked providers: no account, no credentials, nothing created. `python test_idlereport.py` checks which resources count as idle.
 
 ## Good to know
 - Each address gets an AWS confirmation email first; the report is sent only to confirmed addresses.
