@@ -46,7 +46,7 @@ variable "regions" {
   type        = list(string)
   default     = []
   validation {
-    condition     = alltrue([for r in var.regions : can(regex("^[a-z]{2}(-gov|-iso[a-z]?)?-[a-z]+-[0-9]$", r))])
+    condition     = alltrue([for r in var.regions : can(regex("^[a-z]{2}(-gov|-iso[a-z]?)?-[a-z]+-[0-9]+$", r))])
     error_message = "Use region codes, e.g. ap-south-1. Leave the list empty for the region the kit is applied in."
   }
 }
