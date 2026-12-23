@@ -58,7 +58,7 @@ Full example: [`examples/basic`](examples/basic).
 
 ## Tests
 
-`terraform test` runs plan-only checks with mocked providers: no account, no credentials, nothing created. `python test_idlereport.py` checks which resources count as idle.
+`terraform test` runs plan-only checks: no account, no credentials, nothing created. The AWS provider is real but gets dummy credentials and an overridden account id, so the IAM statements the tests assert on are the ones the provider would really write. The tests need Terraform 1.11 or later; the module itself needs only 1.6. `python test_idlereport.py` checks which resources count as idle.
 
 ## Good to know
 - Each address gets an AWS confirmation email first; the report is sent only to confirmed addresses.
