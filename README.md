@@ -68,3 +68,6 @@ Full example: [`examples/basic`](examples/basic).
 
 ## Support
 Open an issue on GitHub. Want CoverOps engineers to apply it for you? See the setup service on marketplace.coverops.dev.
+
+## Trademarks
+Not affiliated with, endorsed by or sponsored by the owners of AWS, Terraform, OpenTofu and GitHub. These names are used only to describe what the kit works with; any trademarks belong to their owners.
